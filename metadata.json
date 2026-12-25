@@ -1,0 +1,6 @@
+{
+  "name": "BIUZEK",
+  "description": "Plataforma web para descubrir, ver y organizar videos en línea con reproductor avanzado, biblioteca personal, suscripciones y carga de videos propios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
